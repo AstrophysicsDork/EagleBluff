@@ -42,6 +42,9 @@
 
 - [ ] Return ferry passes/cards (if applicable)
 - [ ] Leave keys / lockbox as instructed <!-- TODO -->
+- [ ] Check today's ferry schedule and the cancellations PDF: you leave on an IS (island) run, and low tides can cancel runs
+- [ ] Bring cash for the crossing: $25 per vehicle + $5 per guest
+- [ ] Flying out? Allow 1 hr 15 min to 1 hr 45 min from the mainland dock to SeaTac, plus the ferry wait and crossing
 
 ---
 
